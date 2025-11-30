@@ -1,0 +1,1 @@
+The "[New Tab](https://newtab.fwh.is/?i=1)" site is a site i made for the browser!
